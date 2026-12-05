@@ -1,2 +1,12 @@
 themoviedb-cli
 dist/
+
+# Secrets and local credentials
+.env
+.env.*
+*.pem
+*.key
+*.p12
+credentials.json
+config.json
+coverage.out
